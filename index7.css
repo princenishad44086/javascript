@@ -1,0 +1,46 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    width: 90%;
+    margin: auto;
+}
+
+header {
+    padding: 25px 0;
+    text-align: center;
+}
+
+.hero {
+    padding: 60px 0;
+}
+
+.hero-content {
+    width: 80%;
+    margin: auto;
+}
+
+.hero-content p {
+    margin-bottom: 20px;
+}
+
+.hero-formula {
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+.hero-formula h3 {
+    margin-bottom: 15px;
+}
+
+.hero-result {
+    margin-top: 30px;
+}
+
+.hero-result h3 {
+    margin-bottom: 15px;
+}
